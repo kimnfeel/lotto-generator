@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>로또 번호 추첨기</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>🎱 로또 번호 추첨기</h1>
+    <p class="subtitle">버튼을 누르면 1~45 중 6개를 무작위로 뽑아드려요</p>
+
+    <div id="balls" class="balls" aria-live="polite">
+      <!-- 번호 공이 여기에 들어갑니다 -->
+    </div>
+
+    <button id="drawBtn" class="draw-btn">번호 뽑기</button>
+
+    <section class="history">
+      <h2>이전 추첨 기록</h2>
+      <ul id="historyList" class="history-list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

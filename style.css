@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", "Malgun Gothic", sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+  color: #333;
+}
+
+.container {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+  padding: 40px 32px;
+  max-width: 480px;
+  width: 100%;
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #888;
+  font-size: 0.95rem;
+  margin-bottom: 32px;
+}
+
+.balls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  min-height: 64px;
+  margin-bottom: 32px;
+  align-items: center;
+}
+
+.ball {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #fff;
+  box-shadow: inset -4px -4px 8px rgba(0, 0, 0, 0.2);
+  animation: pop 0.4s ease backwards;
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0) rotate(-180deg);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1) rotate(0);
+    opacity: 1;
+  }
+}
+
+.placeholder {
+  color: #bbb;
+  font-size: 1rem;
+}
+
+/* 번호대별 색상 (실제 로또 공 색상) */
+.range-1 { background: #fbc400; }   /* 1~10  노랑 */
+.range-2 { background: #69c8f2; }   /* 11~20 파랑 */
+.range-3 { background: #ff7272; }   /* 21~30 빨강 */
+.range-4 { background: #aaaaaa; }   /* 31~40 회색 */
+.range-5 { background: #b0d840; }   /* 41~45 초록 */
+
+.draw-btn {
+  background: #764ba2;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 16px 40px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.1s, background 0.2s;
+}
+
+.draw-btn:hover {
+  background: #5e3a85;
+}
+
+.draw-btn:active {
+  transform: scale(0.96);
+}
+
+.history {
+  margin-top: 36px;
+  text-align: left;
+}
+
+.history h2 {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 12px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 8px;
+}
+
+.history-list {
+  list-style: none;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.history-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px dashed #eee;
+  letter-spacing: 1px;
+}
+
+.history-list li:last-child {
+  border-bottom: none;
+}
+
+.history-list li.empty {
+  color: #bbb;
+  justify-content: center;
+  letter-spacing: 0;
+}
+
+.del-btn {
+  background: none;
+  border: none;
+  color: #ccc;
+  font-size: 0.9rem;
+  cursor: pointer;
+  padding: 2px 8px;
+  border-radius: 6px;
+  transition: color 0.2s, background 0.2s;
+}
+
+.del-btn:hover {
+  color: #ff5252;
+  background: #ffeaea;
+}
